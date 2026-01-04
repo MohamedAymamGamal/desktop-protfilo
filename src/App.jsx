@@ -1,9 +1,10 @@
-import Nabvar from "./components/Navbar"
-
+import { Welcome,Navbar } from "#components"
+import "./index.css";
 const App = () => {
   return (
     <div>
-      <Nabvar />
+      <Navbar />
+      <Welcome />
     </div>
   )
 }
