@@ -3,5 +3,5 @@ import Safari from "#windows/Safari";
 import Resume from "#windows/Resume";
 import Finder from "#windows/Finder";
 import Text from "#windows/Text";
-import Contant from "#windows/Contant";
-export { Terminal, Safari, Resume, Finder,Text,Contant };
+import Contact from "#windows/Contact";
+export { Terminal, Safari, Resume, Finder,Text,Contact };
