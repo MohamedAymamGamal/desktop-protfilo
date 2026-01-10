@@ -2,7 +2,7 @@ import{ Navbar, Welcome, Dock } from "#components";
 import "./index.css";
 import { gsap } from "gsap";
 import { Draggable } from "gsap/Draggable";
-import {Terminal,Safari,Resume }from "#windows";
+import {Terminal,Safari,Resume,Finder,Text,Contant }from "#windows";
 gsap.registerPlugin(Draggable);
 const App = () => {
   return (
@@ -13,6 +13,10 @@ const App = () => {
       <Terminal />
       <Safari />
       <Resume/>
+      <Finder/>
+      <Text/>
+      <Contant/>
+      {/* <ImageText/> */}
     </div>
   )
 }

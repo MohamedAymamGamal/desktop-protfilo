@@ -1,6 +1,7 @@
 import Terminal from "#windows/Terminal";
 import Safari from "#windows/Safari";
 import Resume from "#windows/Resume";
-
-
-export { Terminal, Safari, Resume };
+import Finder from "#windows/Finder";
+import Text from "#windows/Text";
+import Contant from "#windows/Contant";
+export { Terminal, Safari, Resume, Finder,Text,Contant };
