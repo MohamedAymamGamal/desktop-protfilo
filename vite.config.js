@@ -7,6 +7,12 @@ import { fileURLToPath } from 'url'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // FORCE ESBUILD TO IGNORE THE JSCONFIG FILE REQUIREMENT
+  esbuild: {
+    tsconfigRaw: {
+      compilerOptions: {}
+    }
+  },
   resolve: {
     alias: {
       '#components': resolve(dirname(fileURLToPath(import.meta.url)), 'src/components'),
