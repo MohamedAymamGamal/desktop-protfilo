@@ -6,6 +6,7 @@ import { WindowControls } from '#components';
 const Text = () => {
   const { windows } = useWindowStore();
 
+  
   // Access file data for this window
   const data = windows.txtfile?.data;
 

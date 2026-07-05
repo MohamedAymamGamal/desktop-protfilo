@@ -6,6 +6,7 @@ import { Check,Flag } from 'lucide-react';
 const Terminal = () => {
   return (
     <div>
+      
       <div id='window-header'>
         <WindowControls target="terminal">windows controls</WindowControls>
         <h1>TechStack</h1>
